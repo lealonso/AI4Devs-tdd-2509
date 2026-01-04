@@ -270,6 +270,36 @@ npx prisma migrate dev
 
 Una vez has dado todos los pasos, deberías poder guardar nuevos candidatos, tanto via web, como via API, y verlos en la base de datos.
 
+## Testing
+
+El proyecto está configurado para ejecutar tests unitarios usando Jest con TypeScript (ts-jest).
+
+### Ejecutar Tests
+
+Para ejecutar los tests unitarios, navega al directorio backend y ejecuta:
+
+```sh
+cd backend
+npm test
+```
+
+O también puedes usar:
+
+```sh
+cd backend
+npx jest
+```
+
+### Configuración
+
+- **Jest Config**: `backend/jest.config.js` - Configuración de Jest con ts-jest
+- **TypeScript Config**: `backend/tsconfig.json` - Incluye los tipos de Jest
+- **Tests**: Los archivos de test deben tener la extensión `.test.ts` o `.spec.ts` y estar en el directorio `src/`
+
+### Ejemplo de Test
+
+Se ha incluido un test de ejemplo en `backend/src/application/validator.test.ts` que demuestra cómo escribir tests para el validador de candidatos.
+
 ```
 POST http://localhost:3010/candidates
 {

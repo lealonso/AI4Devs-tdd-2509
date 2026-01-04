@@ -19,6 +19,18 @@ You will also see any lint errors in the console.
 Launches the test runner in the interactive watch mode.\
 See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
 
+El proyecto está configurado para ejecutar tests unitarios usando Jest con TypeScript (ts-jest) y React Testing Library.
+
+#### Configuración de Testing
+
+- **Jest Config**: `frontend/jest.config.js` - Configuración de Jest con ts-jest para React
+- **Setup Tests**: `frontend/src/setupTests.ts` - Configuración inicial para jest-dom
+- **Tests**: Los archivos de test deben tener la extensión `.test.ts`, `.test.tsx`, `.spec.ts` o `.spec.tsx` y estar en el directorio `src/`
+
+#### Ejemplo de Test
+
+Se ha incluido un test de ejemplo en `frontend/src/services/candidateService.test.ts` que demuestra cómo escribir tests para los servicios.
+
 ### `npm run build`
 
 Builds the app for production to the `build` folder.\
