@@ -1,4 +1,4 @@
-import { validateCandidateData } from '../../src/application/validator';
+import { validateCandidateData } from '../../application/validator';
 
 describe('Validator', () => {
   describe('validateCandidateData', () => {
